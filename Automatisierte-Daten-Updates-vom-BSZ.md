@@ -1,6 +1,6 @@
 # Übersicht
 
-Komplett neue Datenabzüge als auch Differenzabzüge und Löschlisten werden vom BSZ auf deren FTP-Server periodisch bereitgestellt.  Cron-Skripte verarbeiten diese dann und spielen sie automatisch in KrimDok ein.
+Komplett neue Datenabzüge als auch Differenzabzüge und Löschlisten werden vom BSZ auf deren FTP-Server periodisch bereitgestellt.  Cron-Skripte verarbeiten diese dann und spielen sie automatisch in KrimDok ein.  Die vom BSZ-Server herunterkopiereten Daten als auch die Konfigurationsdateien der Skripte befinden sich in `/usr/local/vufind2/bsz_daten`.
 
 # Komplettabzüge
 
