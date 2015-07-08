@@ -13,3 +13,5 @@ Das Bearbeiten der heruntergeladenen Daten und Einspielen in SOLR erfolgt mit de
      `0 5 * * * cd /usr/local/vufind2/bsz_daten && /usr/local/bin/initiate_marc_pipeline.py krimdok-team@ub.uni-tuebingen.de /usr/local/bin/krimdok_marc_pipeline.sh > /tmp/initiate_marc_pipeline.log 2>&1`
 
 # Differenzabzüge und Löschlisten
+
+Differenzabzüge und Löschlisten werden auch mittels des `fetch_marc_updates.py` vom BSZ FTP-Server heruntergezogen.
