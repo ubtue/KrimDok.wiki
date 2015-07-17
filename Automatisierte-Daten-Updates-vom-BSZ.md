@@ -14,4 +14,4 @@ Das Bearbeiten der heruntergeladenen Daten und Einspielen in SOLR erfolgt mit de
 
 # Differenzabzüge und Löschlisten
 
-Differenzabzüge und Löschlisten werden auch mittels des `fetch_marc_updates.py` vom BSZ FTP-Server heruntergezogen.
+Differenzabzüge und Löschlisten werden auch mittels des `fetch_marc_updates.py` vom BSZ FTP-Server heruntergezogen.  Das Skript `handle_partial_updates.py` bringt alte Komplettabzüge mit Hilfe der Differenzabzüge und der Löschlisten auf den neuesten Stand so dass ein späterer Lauf von ` initiate_marc_pipeline.py` damit arbeiten kann.
