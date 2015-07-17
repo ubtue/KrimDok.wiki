@@ -4,7 +4,7 @@ Komplett neue Datenabzüge als auch Differenzabzüge und Löschlisten werden vom
 
 # Komplettabzüge
 
-Komplettabzüge (und auch die Differenzabzüge und Löschlisten) werden mittels des Skripts `fetch_marc_updates.py`, welches in `/usr/local/bin` installiert ist und mit `cron` nächtlich um 3 Uhr früh ausgeführt wird.  Der Crontab-Eintrag ist wie folgt:
+Komplettabzüge (und auch die Differenzabzüge und Löschlisten) werden mittels des Skripts `fetch_marc_updates.py`, welches in `/usr/local/bin` installiert ist und mit `cron` nächtlich um 3 Uhr früh ausgeführt.  Der Crontab-Eintrag ist wie folgt:
 
       `0 3 * * * cd /usr/local/vufind2/bsz_daten && /usr/local/bin/fetch_marc_updates.py krimdok-team@ub.uni-tuebingen.de > /tmp/fetch_marc_updates.log 2>&1`
 
