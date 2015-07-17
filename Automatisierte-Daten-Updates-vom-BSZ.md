@@ -8,7 +8,7 @@ Komplettabzüge (und auch die Differenzabzüge und Löschlisten) werden mittels 
 
       `0 3 * * * cd /usr/local/vufind2/bsz_daten && /usr/local/bin/fetch_marc_updates.py krimdok-team@ub.uni-tuebingen.de > /tmp/fetch_marc_updates.log 2>&1`
 
-Das Bearbeiten der heruntergeladenen Daten und Einspielen in SOLR erfolgt mit dem `initiate_marc_pipeline.py`-Skript welches täglich um 5 Uhr morgens ausgeführt wird.  Der zugehörige Cron-Eintrag ist:
+Das Bearbeiten der heruntergeladenen Daten und Einspielen in SOLR erfolgt mit dem `initiate_marc_pipeline.py`-Skript welches täglich um 5 Uhr morgens ausgeführt wird.  Der zugehörige Crontab-Eintrag ist:
 
      `0 5 * * * cd /usr/local/vufind2/bsz_daten && /usr/local/bin/initiate_marc_pipeline.py krimdok-team@ub.uni-tuebingen.de /usr/local/bin/krimdok_marc_pipeline.sh > /tmp/initiate_marc_pipeline.log 2>&1`
 
