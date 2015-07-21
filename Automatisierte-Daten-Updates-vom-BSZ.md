@@ -14,7 +14,7 @@ Die Annahme ist, dass im Crontab die folgenden Environment-Variablen gesetzt sin
 
 Komplettabzüge (und auch die Differenzabzüge und Löschlisten) werden mittels des Skripts `fetch_marc_updates.py`, welches in `/usr/local/bin` installiert ist und mit `cron` nächtlich um 3 Uhr früh ausgeführt.  Der Crontab-Eintrag ist wie folgt:
 
-      `0 3 * * * cd "$BSZ_DATEN" && /usr/local/bin/fetch_marc_updates.py krimdok-team@ub.uni-tuebingen.de > /tmp/fetch_marc_updates.log 2>&1`
+      0 3 * * * cd "$BSZ_DATEN" && /usr/local/bin/fetch_marc_updates.py krimdok-team@ub.uni-tuebingen.de > /tmp/fetch_marc_updates.log 2>&1
 
 Das Bearbeiten der heruntergeladenen Daten und Einspielen in SOLR erfolgt mit dem `initiate_marc_pipeline.py`-Skript welches täglich um 5 Uhr morgens ausgeführt wird.  Der zugehörige Crontab-Eintrag ist:
 
