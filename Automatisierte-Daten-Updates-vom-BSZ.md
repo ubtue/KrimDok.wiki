@@ -36,4 +36,4 @@ Root versendet werden sollte mit Postfix eine E-Mail-Benachrichtigung eingericht
 
 Zum Testen der korrekten Konfiguration kann folgendes Kommando genutzt werden:
 
-    echo "From root on sobek." | mail -s "test message" root
+    echo "From root on $(hostname)." | mail -s "test message" root
