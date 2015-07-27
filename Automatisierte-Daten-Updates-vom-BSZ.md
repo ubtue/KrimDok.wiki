@@ -27,7 +27,7 @@ Differenzabzüge und Löschlisten werden auch mittels des `fetch_marc_updates.py
 ## Einrichten von erweiterten Fehlermeldung per E-Mail 
 
 Da, wenn Probleme bei den Cron-Jobs auftreten etc., zum Teil nur Emails an
-Root versendet werden kann mit Postfix eine E-Mail-Benachrichtigung eingerichtet werden:
+Root versendet werden sollte mit Postfix eine E-Mail-Benachrichtigung eingerichtet werden:
 
     yum install postfix
     echo "root:           krimdok-team@ub.uni-tuebingen.de" >> /etc/aliases
