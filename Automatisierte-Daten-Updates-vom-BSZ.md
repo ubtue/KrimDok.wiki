@@ -24,7 +24,7 @@ Differenzabzüge und Löschlisten werden auch mittels des `fetch_marc_updates.py
 
     0 4 * * * cd "$BSZ_DATEN" && /usr/local/bin/handle_partial_updates.py krimdok-team@ub.uni-tuebingen.de > /tmp/handle_partial_updates.log 2>&1
 
-## Einrichten von erweiterten Fehlermeldung per E-Mail 
+## Einrichten von erweiterten Fehlermeldungen per E-Mail 
 
 Da, wenn Probleme bei den Cron-Jobs auftreten etc., zum Teil nur Emails an
 Root versendet werden sollte mit Postfix eine E-Mail-Benachrichtigung eingerichtet werden:
