@@ -34,6 +34,6 @@ Root versendet werden sollte mit Postfix eine E-Mail-Benachrichtigung eingericht
     newaliases
     systemctl restart postfix.service
 
-Zum Testen der korrekten Konfiguration kann folgendes Script genutzt werden:
+Zum Testen der korrekten Konfiguration kann folgendes Kommando genutzt werden:
 
     echo "From root on sobek." | mail -s "test message" root
