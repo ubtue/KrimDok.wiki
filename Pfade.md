@@ -21,7 +21,7 @@ Ordner für Cron-Skripte und ihre Hilfsmodule
 
    /usr/local/bin
 
-Orderner für Konfigurationsdateien und Daten für die Cron-Skripte
+Ordner für Konfigurationsdateien und Daten für die Cron-Skripte
 
     /usr/local/vufind2/ub_tools/bsz_daten
 
