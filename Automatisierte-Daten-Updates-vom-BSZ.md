@@ -4,10 +4,11 @@ Komplett neue Datenabzüge als auch Differenzabzüge und Löschlisten werden vom
 
 Die Annahme ist, dass im Crontab die folgenden Environment-Variablen gesetzt sind:
 
-     PATH=/usr/local/bin:/bin:/usr/bin
-     SHELL=/bin/bash
-     BSZ_DATEN=/usr/local/vufind2/ub_tools/bsz_daten
-     EMAIL=krimdok-team@ub.uni-tuebingen.de
+    PATH=/usr/local/bin:/bin:/usr/bin
+    SHELL=/bin/bash
+    BSZ_DATEN=/usr/local/vufind2/ub_tools/bsz_daten
+    BIN=/usr/local/bin
+    EMAIL=krimdok-team@ub.uni-tuebingen.de
 
 ## Komplettabzüge
 
