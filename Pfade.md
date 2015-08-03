@@ -9,7 +9,7 @@ Ein VuFind-Modul für allgemeine Anpassungen
 
     /usr/local/vufind2/module/tueLib
 
-Order für CGI-Skripte, wie full_text_lookup
+Order für CGI-Skripte, wie `full_text_lookup` etc.
 
     /var/www/cgi-bin/
 
