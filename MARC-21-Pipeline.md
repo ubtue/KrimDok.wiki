@@ -4,8 +4,7 @@
 
 Die MARC-Datensätze (übergeordnete und Titeldaten) die wir vom BSZ bekommen
 werden nicht direkt in VuFind importiert sondern zuerst mit verschiedenen
-C++-Filtern aufbereitet.
-
+C++-Filtern aufbereitet. (Die Pipeline wird in KrimDok mittels eines von `cron` gestarteten Python-Skriptes mit dem Namen `initiate_marc_pipeline.py` ausgeführt.)
 
 ## 1. Filtern von übergeordneten Daten
 
