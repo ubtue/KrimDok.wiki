@@ -107,7 +107,10 @@ Diese wird dann wieder beim Datenimport in SOLR ausgelesen und zwar mittels des 
 Tools.
 
 >   create_full_text_db TitelUndLokaldaten-normalised-with-issns.mrc \
-    TitelUndLokaldaten-normalised-with-issns-and-full-text-links.mrc
+    TitelUndLokaldaten-normalised-with-issns-and-full-text-links.mrc \
+    full_text.db
+
+Die `full_text.db` Datei muss dann vor dem nächsten Datenimport ins VuFind ins Verzeichnis `/var/lib/tuelib/` kopiert werden.
 
 
 ## One Script to Rule Them All
