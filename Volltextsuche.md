@@ -2,7 +2,7 @@
 
 ## Übersicht
 
-Beim Datenimport werden URLs, welche auf die Texte verweisen, aus dem MARC-21-Unterfeld `856e` ausgelesen und an den Indexierer Tika übergeben.  Dieser erzeugt den in SOLR gepeicherten Index.  Der Lookup der Texte geschiet mittels des in `/var/www/cgi-bin/` installierten `full_text_lookup` CGI-Programms.
+Beim Datenimport werden URLs, welche auf die Texte verweisen, aus dem MARC-21-Unterfeld `856e` ausgelesen und an den Indexierer Tika übergeben.  Dieser erzeugt den in SOLR gepeicherten Index.  Der Lookup der Texte beim Import geschiet mittels des in `/var/www/cgi-bin/` installierten `full_text_lookup` CGI-Programms.
 
 ## Update
 
