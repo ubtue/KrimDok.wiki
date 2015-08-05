@@ -19,7 +19,7 @@ Ordner für allgemeine Konfigurations-, Speicher- oder Datenbankdateien
 
 Ordner für Cron-Skripte und ihre Hilfsmodule
 
-   /usr/local/bin
+    /usr/local/bin
 
 Ordner für Konfigurationsdateien und Daten für die Cron-Skripte
 
