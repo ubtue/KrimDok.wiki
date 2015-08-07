@@ -124,4 +124,5 @@ und `TitelUndLokaldaten-DDMMYY.mrc` entsprechen.  Der Aufruf erfolgt mittels
 
 Wenn das Skript erfolgreich durchläuft, erzeugt es die zwei Dateien
 `TitelUndLokaldaten-normalised-with-issns-and-full-text-links-DDMMYY.mrc` und
-`ÜbergeordneteTitelUndLokaldaten-filtered-and-normalised-with-child-refs-DDMMYY.mrc`
+`ÜbergeordneteTitelUndLokaldaten-filtered-and-normalised-with-child-refs-DDMMYY.mrc`<br />
+Das Skript wird normlerweise durch `initiate_marc_pipeline.py` als Cronjob ausgeführt.
