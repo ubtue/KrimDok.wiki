@@ -2,4 +2,4 @@ Beim Herunterladen und Aufbereiten der Daten vom BSZ erstehen diverse Dateien mi
 
     0 6 * * * cd "$BSZ_DATEN" && purge_old_data.py "$EMAIL" "$BSZ_DATEN" > /tmp/purge_old_data.log 2>&1
 
-Die Konfigurationsdatei befindet sich in `/usr/local/vufind2/ub_tools/bsz_daten` und lautet `purge_old_data.conf`.
+Die Konfigurationsdatei befindet sich in `/var/lib/tuelib/cronjobs` und lautet `purge_old_data.conf`.
