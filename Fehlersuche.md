@@ -1,0 +1,1 @@
+Oft ist eine Einsicht in die Datei `/var/log/httpd/error.log` nützlich, manchmal auch in die Datei `/var/log/vufind.log`.  Für die nächtlichen Cronjobs ist es nützlich sich Dateien die nach dem Cronjob-Skript-Namen aber mit der Erweiterung `.log` anstatt `.py` benannt sind in `/tmp` einzusehen.
