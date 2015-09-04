@@ -25,17 +25,3 @@ Das Bearbeiten der heruntergeladenen Daten und Einspielen in SOLR erfolgt mit de
 Differenzabzüge und Löschlisten werden auch mittels des `fetch_marc_updates.py` vom BSZ FTP-Server heruntergezogen.  Das Skript `handle_partial_updates.py` bringt alte Komplettabzüge mit Hilfe der Differenzabzüge und der Löschlisten auf den neuesten Stand so dass ein späterer Aufruf von ` initiate_marc_pipeline.py` damit arbeiten kann.  Der Crontab-Eintrag um `handle_partial_updates.py` täglich um 4 Uhr morgens ausführen zu lassen lautet:
 
     0 4 * * * cd "$BSZ_DATEN" && "$BIN/handle_partial_updates.py" "$EMAIL" > /tmp/handle_partial_updates.log 2>&1
-
-## Einrichten von erweiterten Fehlermeldungen per E-Mail 
-
-Da, wenn Probleme bei den Cron-Jobs auftreten etc., zum Teil nur Emails an
-Root versendet werden sollte mit Postfix eine E-Mail-Benachrichtigung eingerichtet werden:
-
-    yum install postfix
-    echo "root:           krimdok-team@ub.uni-tuebingen.de" >> /etc/aliases
-    newaliases
-    systemctl restart postfix.service
-
-Zum Testen der korrekten Konfiguration kann folgendes Kommando genutzt werden:
-
-    echo "From root on $(hostname)." | mail -s "test message" root
